@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="stylesheet" href="fm.css">
+</head>
+
+<body>
+    <header>
+        <div class="header">
+
+            <div class="headerbar">
+                <div class="account">
+                    <ul>
+                        <a href="">
+                            <li>
+                                <i class="fa-solid fa-house-chimney"></i>
+                            </li>
+                        </a>
+                        <a href="#">
+                            <li>
+                                <i class="fa-solid fa-magnifying-glass searchicon" id="searchicon1"></i>
+                            </li>
+                        </a>
+                        <div class="search" id="searchinput1">
+                            <input type="search">
+                            <i class="fa-solid fa-magnifying-glass srchicon"></i>
+                        </div>
+                        <a href="sign-up.html">
+                            <li>
+                                <i class="fa-solid fa-user" id="user-mb"></i>
+                            </li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="nav">
+                    <ul>
+                        <a href="index.html">
+                            <li>Home</li>
+                        </a>
+                        <a href="about-us.html">
+                            <li>About Us</li>
+                        </a>
+                        <a href="fm.html">
+                            <li>Food Menu</li>
+                        </a>
+                        <a href="book_table.html">
+                            <li>Book Table</li>
+                        </a>
+                    </ul>
+                </div>
+            </div>
+            <div class="logo">
+                <img src="images/restaurant-logo-elegant-stylized-with-chefs-hat_642617-985.jpg" alt="logo">
+            </div>
+            <div class="bar">
+                <i class="fa-solid fa-bars"></i>
+                <i class="fa-solid fa-xmark" id="hdcross"></i>
+            </div>
+            <div class="nav">
+                <ul>
+                    <a href="index.html">
+                        <li>Home</li>
+                    </a>
+                    <a href="about-us.html">
+                        <li>About Us</li>
+                    </a>
+                    <a href="fm.html">
+                        <li>Food Menu</li>
+                    </a>
+                    <a href="book_table.html">
+                        <li>Book Table</li>
+                    </a>
+                </ul>
+            </div>
+            <div class="account">
+                <ul>
+                    <a href="#">
+                        <li>
+                            <i class="fa-solid fa-house-chimney"></i>
+                        </li>
+                    </a>
+                    <a href="#">
+                        <li>
+                            <i class="fa-solid fa-magnifying-glass searchicon" id="searchicon2"></i>
+                        </li>
+                    </a>
+                    <div class="search" id="searchinput2">
+                        <input type="search">
+                        <i class="fa-solid fa-magnifying-glass searchicon"></i>
+                    </div>
+                    <a href="sign-up.html">
+                        <li>
+                            <i class="fa-solid fa-user" id="user-lap"></i>
+                        </li>
+                    </a>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+
+
+    <div class="food_menu">
+        <h2 class="logo">Food Menu</h2>
+        <div id="cart_icon">
+            <i class="fa-solid fa-cart-shopping "></i>
+            <span class="cart_item_count"></span>
+        </div>
+    </div>
+
+    <div class="cart">
+        <h2 class="cart_title">Your Cart</h2>
+        <div class="cart_content">
+            <!-- <div class="cart_box">
+                <img src="images/coldDrink1.webp" class="cart_img">
+                <div class="cart_detail">
+                    <h2 class="cart_product_title">Cold Drink Water</h2>
+                    <span class="cart_price">$5.00</span>
+                    <div class="cart_quantity">
+                        <button id="decrement">-</button>
+                        <span class="number">1</span>
+                        <button id="increment">-</button>
+                    </div>
+                </div>
+                <i class="fa-solid fa-trash-arrow-up cart_remove"></i>
+            </div> -->
+        </div>
+        <div class="total">
+            <div class="total_title">Total</div>
+            <div class="total_price">₹ 00</div>
+        </div>
+        <button class="btn_buy">Place Order</button>
+        <p class="message" id="message"></p>
+        <i class="fa-solid fa-xmark" id="cart_close"></i>
+    </div>
+
+    <section class="shop">
+        <h1 class="section_title">
+            </h3>
+            <div class="product_content">
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/coldDrink1.webp" alt="">
+                    </div>
+                    <h2 class="product_title">Cold Drink 1</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹99.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/coldDrink2.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Cold Drink 2</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹99.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/cc1.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Cold Drink 3</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹149.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/cc4.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Cold Drink 4</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹149.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/cc2.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Cold Drink 5</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹129.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/cc3.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Cold Drink 6</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹159.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/pizz2.webp" alt="">
+                    </div>
+                    <h2 class="product_title">Pizza 1</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹199.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/pizza3.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Pizza 2</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹199.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/pizza4.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Pizza 3</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹199.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/pasta3.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Pasta 1</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹99.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/pasta2.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Pasta 2</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹99.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/pasta3.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Pasta 3</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹99.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/burger1.jpeg" alt="">
+                    </div>
+                    <h2 class="product_title">Burger 1</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹60.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/burger2.jpeg" alt="">
+                    </div>
+                    <h2 class="product_title">Burger 2</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹60.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/burger3.jpeg" alt="">
+                    </div>
+                    <h2 class="product_title">Burger 3</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹60.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/ff1.avif" alt="">
+                    </div>
+                    <h2 class="product_title">French Fries 1</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹99.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/ff4.avif" alt="">
+                    </div>
+                    <h2 class="product_title">French Fries 2</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹99.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/ff3.avif" alt="">
+                    </div>
+                    <h2 class="product_title">French Fries 3</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹99.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/cake3.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Cake 1</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹299.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/cake2.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Cake 2</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹399.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+                <div class="product_box">
+                    <div class="img_box">
+                        <img src="images/cake3.avif" alt="">
+                    </div>
+                    <h2 class="product_title">Cake 3</h2>
+                    <p class="desc">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Ratione, tempore.</p>
+                    <div class="price_and_cart">
+                        <span class="price">₹349.00</span>
+                        <i class="fa-solid fa-bag-shopping add_cart"></i>
+                    </div>
+                </div>
+            </div>
+    </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="footer">
+        <div class="footer-1">
+            <div class="logo">
+                <img src="images/logo.jpg" alt="">
+            </div>
+            <div>
+                <address>
+                    <p>Email: omjitrivedi17@gmail.com</p>
+                    <p>YouTube: Omjitrivedi Sweets</p>
+                    <p>Mr. Omji Trivedi 123, <br> My street, New Delhi <br>India</p>
+                </address>
+            </div>
+        </div>
+        <div class="footer-2">
+            <img src="images/footerlogo.avif" alt="">
+            <h2>Powered by <em>Omji Trivedi</em></h2>
+        </div>
+    </div>
+    <script src="fm.js"></script>
+</body>

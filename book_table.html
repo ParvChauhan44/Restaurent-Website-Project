@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Restaurant Website</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+    <link rel="icon" type="image" href="images/favion.png">
+    <link rel="stylesheet" href="book_table.css">
+</head>
+
+<body>
+    <header>
+        <div class="header">
+
+            <div class="headerbar">
+                <div class="account">
+                    <ul>
+                        <a href="">
+                            <li>
+                                <i class="fa-solid fa-house-chimney"></i>
+                            </li>
+                        </a>
+                        <a href="#">
+                            <li>
+                                <i class="fa-solid fa-magnifying-glass searchicon" id="searchicon1"></i>
+                            </li>
+                        </a>
+                        <div class="search" id="searchinput1">
+                            <input type="search">
+                            <i class="fa-solid fa-magnifying-glass srchicon"></i>
+                        </div>
+                        <a href="sign-up.html">
+                            <li>
+                                <i class="fa-solid fa-user" id="user-mb"></i>
+                            </li>
+                        </a>
+                    </ul>
+                </div>
+                <div class="nav">
+                    <ul>
+                        <a href="index.html">
+                            <li>Home</li>
+                        </a>
+                        <a href="about-us.html">
+                            <li>About Us</li>
+                        </a>
+                        <a href="fm.html">
+                            <li>Food Menu</li>
+                        </a>
+                        <a href="book_table.html">
+                            <li>Book Table</li>
+                        </a>
+                    </ul>
+                </div>
+            </div>
+            <div class="logo">
+                <img src="images/restaurant-logo-elegant-stylized-with-chefs-hat_642617-985.jpg" alt="logo">
+            </div>
+            <div class="bar">
+                <i class="fa-solid fa-bars"></i>
+                <i class="fa-solid fa-xmark" id="hdcross"></i>
+            </div>
+            <div class="nav">
+                <ul>
+                    <a href="index.html">
+                        <li>Home</li>
+                    </a>
+                    <a href="about-us.html">
+                        <li>About Us</li>
+                    </a>
+                    <a href="fm.html">
+                        <li>Food Menu</li>
+                    </a>
+                    <a href="book_table.html">
+                        <li>Book Table</li>
+                    </a>
+                </ul>
+            </div>
+            <div class="account">
+                <ul>
+                    <a href="#">
+                        <li>
+                            <i class="fa-solid fa-house-chimney"></i>
+                        </li>
+                    </a>
+                    <a href="#">
+                        <li>
+                            <i class="fa-solid fa-magnifying-glass searchicon" id="searchicon2"></i>
+                        </li>
+                    </a>
+                    <div class="search" id="searchinput2">
+                        <input type="search">
+                        <i class="fa-solid fa-magnifying-glass searchicon"></i>
+                    </div>
+                    <a href="sign-up.html">
+                        <li>
+                            <i class="fa-solid fa-user" id="user-lap"></i>
+                        </li>
+                    </a>
+                </ul>
+            </div>
+        </div>
+    </header>
+
+
+
+    <body>
+       <div class="wrapper">
+         <div class="container">
+            <h2>Book a Table</h2>
+            <form id="bookingForm">
+                <label for="table">Select Table :</label>
+                <select id="table" required>
+                    <option value="">Choose a table</option>
+                    <option value="1">Table 1</option>
+                    <option value="2">Table 2</option>
+                    <option value="3">Table 3</option>
+                    <option value="4">Table 4</option>
+                    <option value="5">Table 5</option>
+                    <option value="6">Table 6</option>
+                    <option value="7">Table 7</option>
+                    <option value="8">Table 8</option>
+                </select>
+                <br><br>
+                <label for="name">Your Name :</label>
+                <input type="text" id="name" required placeholder="enter your name">
+                <br><br>
+                <label for="phone">Contact :</label>
+                <input type="tel" id="contact" pattern="[0-9]{10}" required placeholder="10-digit number">
+                <br><br>
+                <label for="time">Booking Time :</label>
+                <input type="time" id="time" required>
+                <br><br>
+                <label for="table">Guests :</label>
+                <select id="guests" required>
+                    <option value="">Total no. of guests</option>
+                    <option value="1">1</option>
+                    <option value="2">2</option>
+                    <option value="3">3</option>
+                    <option value="4">4</option>
+                    <option value="5">5+</option>
+                </select>
+                <br><br>
+                <div class="btn_group">
+                    <button type="button" onclick="checkAvailability()">Check</button>
+                    <button type="submit">Book</button>
+                </div>
+            </form>
+
+            <p class="message" id="message"></p>
+        </div>
+
+       </div>
+
+
+
+        <div class="footer">
+            <div class="footer-1">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="">
+                </div>
+                <div>
+                    <address>
+                        <p>Email: omjitrivedi17@gmail.com</p>
+                        <p>YouTube: Omjitrivedi Sweets</p>
+                        <p>Mr. Omji Trivedi 123, <br> My street, New Delhi <br>India</p>
+                    </address>
+                </div>
+            </div>
+            <div class="footer-2">
+                <img src="images/footerlogo.avif" alt="">
+                <h2>Powered by <em>Omji Trivedi</em></h2>
+            </div>
+        </div>
+
+
+        <script src="book_table.js"></script>
+    </body>
